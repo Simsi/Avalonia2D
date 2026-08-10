@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net8.0-browser</TargetFrameworks>
+    <RootNamespace>Avalonia2D.Render2D</RootNamespace>
+    <AssemblyName>Avalonia2D.Render2D</AssemblyName>
+    <PackageId>Avalonia2D.Render2D</PackageId>
+    <Description>GPU-first sprite storage, planning and rendering for Avalonia2D.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Avalonia2D.Core/Avalonia2D.Core.csproj" />
+    <ProjectReference Include="../Avalonia2D.Graphics/Avalonia2D.Graphics.csproj" />
+    <ProjectReference Include="../Avalonia2D.Scene/Avalonia2D.Scene.csproj" />
+    <ProjectReference Include="../Avalonia2D.Resources/Avalonia2D.Resources.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net8.0-browser</TargetFrameworks>
+    <RootNamespace>Avalonia2D.Physics</RootNamespace>
+    <AssemblyName>Avalonia2D.Physics</AssemblyName>
+    <PackageId>Avalonia2D.Physics</PackageId>
+    <Description>Data-oriented native 2D rigid-body physics, collision queries and incremental World2D synchronization.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Avalonia2D.Core/Avalonia2D.Core.csproj" />
+    <ProjectReference Include="../Avalonia2D.Scene/Avalonia2D.Scene.csproj" />
+  </ItemGroup>
+</Project>

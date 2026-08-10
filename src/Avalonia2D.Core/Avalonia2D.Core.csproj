@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net8.0-browser</TargetFrameworks>
+    <RootNamespace>Avalonia2D.Core</RootNamespace>
+    <AssemblyName>Avalonia2D.Core</AssemblyName>
+    <PackageId>Avalonia2D.Core</PackageId>
+    <Description>Backend-neutral timing, diagnostics and lifecycle primitives for Avalonia2D.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+</Project>

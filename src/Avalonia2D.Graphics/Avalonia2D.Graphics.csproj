@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net8.0-browser</TargetFrameworks>
+    <RootNamespace>Avalonia2D.Graphics</RootNamespace>
+    <AssemblyName>Avalonia2D.Graphics</AssemblyName>
+    <PackageId>Avalonia2D.Graphics</PackageId>
+    <Description>Backend-neutral retained raster-RHI, render surfaces and frame contracts for Avalonia2D.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Avalonia2D.Core/Avalonia2D.Core.csproj" />
+
+  </ItemGroup>
+</Project>

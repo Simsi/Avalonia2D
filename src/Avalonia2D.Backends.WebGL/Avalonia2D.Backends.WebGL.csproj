@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-browser</TargetFramework>
+    <RootNamespace>Avalonia2D.Backends.WebGL</RootNamespace>
+    <AssemblyName>Avalonia2D.Backends.WebGL</AssemblyName>
+    <PackageId>Avalonia2D.Backends.WebGL</PackageId>
+    <Description>Binary-packet WebGL2 raster-RHI backend for Avalonia2D.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Avalonia2D.Core/Avalonia2D.Core.csproj" />
+    <ProjectReference Include="../Avalonia2D.Graphics/Avalonia2D.Graphics.csproj" />
+    <ProjectReference Include="../Avalonia2D.Avalonia/Avalonia2D.Avalonia.csproj" />
+    <PackageReference Include="Avalonia" />
+    <None Remove="avalonia2d.webgl.js" />
+    <Content Include="avalonia2d.webgl.js" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Pack="true" PackagePath="contentFiles/any/any/2DEngine/WebGL" />
+  </ItemGroup>
+</Project>

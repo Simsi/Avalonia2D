@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net8.0-browser</TargetFrameworks>
+    <RootNamespace>Avalonia2D.Resources</RootNamespace>
+    <AssemblyName>Avalonia2D.Resources</AssemblyName>
+    <PackageId>Avalonia2D.Resources</PackageId>
+    <Description>Stable resource identity and ownership primitives for Avalonia2D.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Avalonia2D.Core/Avalonia2D.Core.csproj" />
+
+  </ItemGroup>
+</Project>

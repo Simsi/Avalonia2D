@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net8.0-browser</TargetFrameworks>
+    <RootNamespace>Avalonia2D.Avalonia</RootNamespace>
+    <AssemblyName>Avalonia2D.Avalonia</AssemblyName>
+    <PackageId>Avalonia2D.Avalonia</PackageId>
+    <Description>Avalonia controls and backend presenter contracts for Avalonia2D.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Avalonia2D.Core/Avalonia2D.Core.csproj" />
+    <ProjectReference Include="../Avalonia2D.Graphics/Avalonia2D.Graphics.csproj" />
+    <ProjectReference Include="../Avalonia2D.Scene/Avalonia2D.Scene.csproj" />
+    <ProjectReference Include="../Avalonia2D.Engine/Avalonia2D.Engine.csproj" />
+    <PackageReference Include="Avalonia" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+    <Avalonia2DDesktopProduction Condition="'$(Avalonia2DDesktopProduction)' == ''">false</Avalonia2DDesktopProduction>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Avalonia2DDesktopProduction)' == 'true'">
+    <Optimize>true</Optimize>
+    <TieredCompilation>true</TieredCompilation>
+    <TieredPGO>true</TieredPGO>
+    <PublishReadyToRun>true</PublishReadyToRun>
+    <DebugSymbols>false</DebugSymbols>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Avalonia2D.Demo/Avalonia2D.Demo.csproj" />
+    <ProjectReference Include="../../src/Avalonia2D.Backends.OpenGL/Avalonia2D.Backends.OpenGL.csproj" />
+    <PackageReference Include="Avalonia.Desktop" />
+  </ItemGroup>
+</Project>

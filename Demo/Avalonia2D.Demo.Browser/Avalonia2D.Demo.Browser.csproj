@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.WebAssembly">
+  <PropertyGroup>
+    <TargetFramework>net8.0-browser</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Avalonia2DBrowserProduction Condition="'$(Avalonia2DBrowserProduction)' == ''">false</Avalonia2DBrowserProduction>
+    <Avalonia2DBrowserThreads Condition="'$(Avalonia2DBrowserThreads)' == ''">false</Avalonia2DBrowserThreads>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Avalonia2DBrowserProduction)' == 'true'">
+    <RunAOTCompilation>true</RunAOTCompilation>
+    <WasmEnableSIMD>true</WasmEnableSIMD>
+    <PublishTrimmed>true</PublishTrimmed>
+    <DebugSymbols>false</DebugSymbols>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Avalonia2DBrowserThreads)' == 'true'">
+    <WasmEnableThreads>true</WasmEnableThreads>
+    <DefineConstants>$(DefineConstants);AVALONIA2D_WASM_THREADS</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Avalonia2D.Demo/Avalonia2D.Demo.csproj" />
+    <ProjectReference Include="../../src/Avalonia2D.Backends.WebGL/Avalonia2D.Backends.WebGL.csproj" />
+    <PackageReference Include="Avalonia.Browser" />
+    <Content Include="../../src/Avalonia2D.Backends.WebGL/avalonia2d.webgl.js" Link="2DEngine/avalonia2d.webgl.js" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

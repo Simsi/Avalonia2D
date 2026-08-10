@@ -1,0 +1,120 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Core", "src\Avalonia2D.Core\Avalonia2D.Core.csproj", "{A10D0101-3F7B-4D28-A101-000000000001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Scene", "src\Avalonia2D.Scene\Avalonia2D.Scene.csproj", "{A10D0114-3F7B-4D28-A114-000000000014}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Render2D", "src\Avalonia2D.Render2D\Avalonia2D.Render2D.csproj", "{A10D0115-3F7B-4D28-A115-000000000015}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Graphics", "src\Avalonia2D.Graphics\Avalonia2D.Graphics.csproj", "{A10D0102-3F7B-4D28-A102-000000000002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Resources", "src\Avalonia2D.Resources\Avalonia2D.Resources.csproj", "{A10D0103-3F7B-4D28-A103-000000000003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Avalonia", "src\Avalonia2D.Avalonia\Avalonia2D.Avalonia.csproj", "{A10D0104-3F7B-4D28-A104-000000000004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Backends.OpenGL", "src\Avalonia2D.Backends.OpenGL\Avalonia2D.Backends.OpenGL.csproj", "{A10D0105-3F7B-4D28-A105-000000000005}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Backends.WebGL", "src\Avalonia2D.Backends.WebGL\Avalonia2D.Backends.WebGL.csproj", "{A10D0106-3F7B-4D28-A106-000000000006}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Demo", "Demo\Avalonia2D.Demo\Avalonia2D.Demo.csproj", "{A10D0107-3F7B-4D28-A107-000000000007}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Demo.Desktop", "Demo\Avalonia2D.Demo.Desktop\Avalonia2D.Demo.Desktop.csproj", "{A10D0108-3F7B-4D28-A108-000000000008}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Demo.Browser", "Demo\Avalonia2D.Demo.Browser\Avalonia2D.Demo.Browser.csproj", "{A10D0109-3F7B-4D28-A109-000000000009}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Tests", "tests\Avalonia2D.Tests\Avalonia2D.Tests.csproj", "{A10D0110-3F7B-4D28-A110-000000000010}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Benchmarks", "benchmarks\Avalonia2D.Benchmarks\Avalonia2D.Benchmarks.csproj", "{A10D0111-3F7B-4D28-A111-000000000011}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Physics", "src\Avalonia2D.Physics\Avalonia2D.Physics.csproj", "{A10D0112-3F7B-4D28-A112-000000000012}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Editor", "src\Avalonia2D.Editor\Avalonia2D.Editor.csproj", "{A10D0113-3F7B-4D28-A113-000000000013}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Serialization", "src\Avalonia2D.Serialization\Avalonia2D.Serialization.csproj", "{A10D0116-3F7B-4D28-A116-000000000016}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia2D.Engine", "src\Avalonia2D.Engine\Avalonia2D.Engine.csproj", "{A10D0117-3F7B-4D28-A117-000000000017}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A10D0101-3F7B-4D28-A101-000000000001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0101-3F7B-4D28-A101-000000000001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0101-3F7B-4D28-A101-000000000001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0101-3F7B-4D28-A101-000000000001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0102-3F7B-4D28-A102-000000000002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0102-3F7B-4D28-A102-000000000002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0102-3F7B-4D28-A102-000000000002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0102-3F7B-4D28-A102-000000000002}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0103-3F7B-4D28-A103-000000000003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0103-3F7B-4D28-A103-000000000003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0103-3F7B-4D28-A103-000000000003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0103-3F7B-4D28-A103-000000000003}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0104-3F7B-4D28-A104-000000000004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0104-3F7B-4D28-A104-000000000004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0104-3F7B-4D28-A104-000000000004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0104-3F7B-4D28-A104-000000000004}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0105-3F7B-4D28-A105-000000000005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0105-3F7B-4D28-A105-000000000005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0105-3F7B-4D28-A105-000000000005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0105-3F7B-4D28-A105-000000000005}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0106-3F7B-4D28-A106-000000000006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0106-3F7B-4D28-A106-000000000006}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0106-3F7B-4D28-A106-000000000006}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0106-3F7B-4D28-A106-000000000006}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0107-3F7B-4D28-A107-000000000007}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0107-3F7B-4D28-A107-000000000007}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0107-3F7B-4D28-A107-000000000007}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0107-3F7B-4D28-A107-000000000007}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0108-3F7B-4D28-A108-000000000008}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0108-3F7B-4D28-A108-000000000008}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0108-3F7B-4D28-A108-000000000008}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0108-3F7B-4D28-A108-000000000008}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0109-3F7B-4D28-A109-000000000009}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0109-3F7B-4D28-A109-000000000009}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0109-3F7B-4D28-A109-000000000009}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0109-3F7B-4D28-A109-000000000009}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0110-3F7B-4D28-A110-000000000010}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0110-3F7B-4D28-A110-000000000010}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0110-3F7B-4D28-A110-000000000010}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0110-3F7B-4D28-A110-000000000010}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0111-3F7B-4D28-A111-000000000011}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0111-3F7B-4D28-A111-000000000011}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0111-3F7B-4D28-A111-000000000011}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0111-3F7B-4D28-A111-000000000011}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0112-3F7B-4D28-A112-000000000012}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0112-3F7B-4D28-A112-000000000012}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0112-3F7B-4D28-A112-000000000012}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0112-3F7B-4D28-A112-000000000012}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0113-3F7B-4D28-A113-000000000013}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0113-3F7B-4D28-A113-000000000013}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0113-3F7B-4D28-A113-000000000013}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0113-3F7B-4D28-A113-000000000013}.Release|Any CPU.Build.0 = Release|Any CPU
+
+		{A10D0114-3F7B-4D28-A114-000000000014}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0114-3F7B-4D28-A114-000000000014}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0114-3F7B-4D28-A114-000000000014}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0114-3F7B-4D28-A114-000000000014}.Release|Any CPU.Build.0 = Release|Any CPU
+
+		{A10D0115-3F7B-4D28-A115-000000000015}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0115-3F7B-4D28-A115-000000000015}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0115-3F7B-4D28-A115-000000000015}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0115-3F7B-4D28-A115-000000000015}.Release|Any CPU.Build.0 = Release|Any CPU
+
+		{A10D0116-3F7B-4D28-A116-000000000016}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0116-3F7B-4D28-A116-000000000016}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0116-3F7B-4D28-A116-000000000016}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0116-3F7B-4D28-A116-000000000016}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A10D0117-3F7B-4D28-A117-000000000017}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A10D0117-3F7B-4D28-A117-000000000017}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A10D0117-3F7B-4D28-A117-000000000017}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A10D0117-3F7B-4D28-A117-000000000017}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

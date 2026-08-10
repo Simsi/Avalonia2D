@@ -1,0 +1,70 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:engine="using:Avalonia2D.Avalonia.Controls"
+             x:Class="Avalonia2D.Demo.MainView">
+  <Grid RowDefinitions="Auto,*,Auto" Background="#10131A">
+    <Border Grid.Row="0" Background="#171C26" Padding="16,12" BorderBrush="#2B3445" BorderThickness="0,0,0,1">
+      <Grid ColumnDefinitions="*,Auto">
+        <StackPanel Spacing="2">
+          <TextBlock Text="Avalonia2D" FontSize="22" FontWeight="SemiBold" Foreground="White" />
+          <TextBlock Text="Stage 11.1–11.6 — GPU animation + exact culling + lock-free RHI + retained WebGL commands" Foreground="#A9B5C7" />
+        </StackPanel>
+        <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+          <ComboBox x:Name="ScenePicker" Width="250" SelectionChanged="OnSceneSelectionChanged" />
+          <ToggleSwitch x:Name="ContinuousToggle" Content="Continuous" IsChecked="True" Click="OnContinuousChanged" />
+        </StackPanel>
+      </Grid>
+    </Border>
+
+    <Grid Grid.Row="1" Margin="16" ColumnDefinitions="*,320">
+      <Border Background="#080A0F" CornerRadius="8" BorderBrush="#30394A" BorderThickness="1" ClipToBounds="True">
+        <engine:GpuSurfaceControl2D x:Name="GpuSurface" ClearColor="#091220" ContinuousRendering="True" TargetFramesPerSecond="60" ShowDiagnostics="True" />
+      </Border>
+      <Border Grid.Column="1" Background="#171C26" CornerRadius="8" BorderBrush="#30394A" BorderThickness="1" Padding="16">
+        <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Spacing="12">
+          <TextBlock Text="Runtime" FontSize="17" FontWeight="SemiBold" />
+          <TextBlock x:Name="BackendText" Text="Backend: initializing" TextWrapping="Wrap" />
+          <TextBlock x:Name="SceneDescriptionText" Foreground="#A9B5C7" TextWrapping="Wrap" />
+          <Separator />
+          <TextBlock Text="Workload" FontWeight="SemiBold" />
+          <ComboBox x:Name="WorkloadPicker" SelectionChanged="OnWorkloadChanged" HorizontalAlignment="Stretch" />
+          <ComboBox x:Name="DirtyPicker" SelectionChanged="OnDirtyCountChanged" HorizontalAlignment="Stretch" />
+          <ToggleSwitch x:Name="AnimationToggle" Content="GPU keyframe animation" IsChecked="True" Click="OnAnimationChanged" />
+          <TextBlock Text="CPU stress cadence" FontWeight="SemiBold" Margin="0,4,0,0" />
+          <ComboBox x:Name="SimulationRatePicker" SelectionChanged="OnSimulationRateChanged" HorizontalAlignment="Stretch" />
+          <ComboBox x:Name="RenderRatePicker" SelectionChanged="OnRenderRateChanged" HorizontalAlignment="Stretch" />
+          <Separator />
+          <TextBlock Text="Camera" FontWeight="SemiBold" />
+          <TextBlock Text="WASD / arrows — pan&#x0a;Middle or right drag — pan&#x0a;Mouse wheel — cursor anchored zoom&#x0a;Home — reset view" Foreground="#A9B5C7" TextWrapping="Wrap" />
+          <Button Content="Reset camera" Click="OnResetCamera" HorizontalAlignment="Stretch" />
+          <Separator />
+          <TextBlock Text="Stage 11.1–11.6 contracts" FontWeight="SemiBold" />
+          <TextBlock Text="• Visual keyframe clips are compiled into retained RGBA32F Texture2DArray data and sampled in the sprite vertex shader&#x0a;• Entity2D.AddAnimation is GPU-first; steady playback performs no per-entity CPU sampling, SpriteStore mutation or instance upload&#x0a;• GPU cross-fade supports per-property masks; Play/Stop/Seek/Speed only update compact playback records&#x0a;• Conservative retained animation bounds keep moving/rotating GPU sprites culling-correct without per-frame CPU refits&#x0a;• Performance Observatory correlates simulation, publication, planning/culling, uploads, RHI backend/transport, GPU, draws and batches&#x0a;• Toggle animation OFF/ON to populate causal ablation telemetry; diagnostic bundle includes the comparison and raw samples&#x0a;• OpenGL and WebGL2 use the same GPU data path; no Canvas2D, WebGL1, software raster or CPU animation/render fallback" Foreground="#A9B5C7" TextWrapping="Wrap" />
+          <TextBlock Text="GPU-biased visibility. Canonical stress profiles are 10,000 / 100,000 / 1,000,000 sprites. The million-sprite scene is materialized lazily on the simulation owner thread so normal demo startup remains representative. Compare RHI logical GPU bytes against retained CPU bytes and pending staging bytes while panning/zooming and changing dirty counts." Foreground="#8ED0A8" TextWrapping="Wrap" />
+          <Button x:Name="HotReloadButton" Content="Hot reload procedural asset" Click="OnHotReload" IsEnabled="False" HorizontalAlignment="Stretch" />
+          <Separator />
+          <TextBlock Text="Stage 11 hardware acceptance" FontWeight="SemiBold" />
+          <TextBlock Text="Captures real presented frames only. Choose a workload/rate/scenario, start capture, then perform the requested lifecycle action. Missing GPU timer/transport/context evidence fails rather than falling back." Foreground="#A9B5C7" TextWrapping="Wrap" />
+          <ComboBox x:Name="AcceptanceWorkloadPicker" HorizontalAlignment="Stretch" />
+          <ComboBox x:Name="AcceptanceRatePicker" HorizontalAlignment="Stretch" />
+          <ComboBox x:Name="AcceptanceScenarioPicker" HorizontalAlignment="Stretch" />
+          <Button Content="Start hardware evidence capture" Click="OnStartAcceptanceCapture" HorizontalAlignment="Stretch" />
+          <Button Content="Run GPU context recovery test" Click="OnContextRecoveryTest" HorizontalAlignment="Stretch" />
+          <Button Content="Copy completed evidence JSON" Click="OnCopyAcceptanceEvidence" HorizontalAlignment="Stretch" />
+          <TextBlock x:Name="AcceptanceStatusText" Foreground="#8ED0A8" TextWrapping="Wrap" />
+          <Separator />
+          <Button Content="Request one frame" Click="OnRequestFrame" HorizontalAlignment="Stretch" />
+          <Button Content="Copy recent log text" Click="OnCopyLogs" HorizontalAlignment="Stretch" />
+          <Button Content="Copy diagnostic bundle JSON" Click="OnCopyDiagnosticBundle" HorizontalAlignment="Stretch" />
+          <TextBlock x:Name="LogActionText" Foreground="#8ED0A8" TextWrapping="Wrap" />
+        </StackPanel>
+        </ScrollViewer>
+      </Border>
+    </Grid>
+
+    <Border Grid.Row="2" Background="#171C26" BorderBrush="#2B3445" BorderThickness="0,1,0,0" Padding="16,8">
+      <TextBlock x:Name="StatusText" Text="Waiting for first Stage 11.6 frame…" Foreground="#A9B5C7" />
+    </Border>
+  </Grid>
+</UserControl>

@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Avalonia2D.Demo.Browser": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:50349;http://localhost:50350"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net8.0-browser</TargetFrameworks>
+    <RootNamespace>Avalonia2D.Engine</RootNamespace>
+    <AssemblyName>Avalonia2D.Engine</AssemblyName>
+    <PackageId>Avalonia2D.Engine</PackageId>
+    <Description>Tiered Public API 1.0 runtime, deterministic systems/services, versioned scene extensions and GPU renderer composition for Avalonia2D.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Avalonia2D.Core/Avalonia2D.Core.csproj" />
+    <ProjectReference Include="../Avalonia2D.Scene/Avalonia2D.Scene.csproj" />
+    <ProjectReference Include="../Avalonia2D.Render2D/Avalonia2D.Render2D.csproj" />
+    <ProjectReference Include="../Avalonia2D.Resources/Avalonia2D.Resources.csproj" />
+    <ProjectReference Include="../Avalonia2D.Physics/Avalonia2D.Physics.csproj" />
+    <ProjectReference Include="../Avalonia2D.Serialization/Avalonia2D.Serialization.csproj" />
+  </ItemGroup>
+</Project>

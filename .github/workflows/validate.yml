@@ -1,0 +1,66 @@
+name: validate
+on:
+  push:
+  pull_request:
+
+jobs:
+  static-contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate Stage 2 through 11.8.1 control contracts
+        run: node eng/validate-stage118-control.mjs # predecessors: validate-stage117118.mjs -> validate-stage115116.mjs
+
+  managed-desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.100'
+      - name: Validate source contracts
+        run: node eng/validate-stage118-control.mjs # predecessors: validate-stage117118.mjs -> validate-stage115116.mjs
+      - name: Restore managed tests
+        run: dotnet restore tests/Avalonia2D.Tests/Avalonia2D.Tests.csproj
+      - name: Restore desktop demo
+        run: dotnet restore Demo/Avalonia2D.Demo.Desktop/Avalonia2D.Demo.Desktop.csproj
+      - name: Test
+        run: dotnet test tests/Avalonia2D.Tests/Avalonia2D.Tests.csproj -c Release --no-restore --logger "trx;LogFileName=stage117118-control-${{ matrix.os }}.trx"
+      - name: Build desktop demo
+        run: dotnet build Demo/Avalonia2D.Demo.Desktop/Avalonia2D.Demo.Desktop.csproj -c Release --no-restore
+      - name: Upload test log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tests-${{ matrix.os }}
+          path: '**/stage117118-control-${{ matrix.os }}.trx'
+          if-no-files-found: ignore
+
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.100'
+      - name: Install WebAssembly workload
+        run: dotnet workload install wasm-tools
+      - name: Validate source and WebGL2 packet contracts
+        run: node eng/validate-stage118-control.mjs # predecessors: validate-stage117118.mjs -> validate-stage115116.mjs
+      - name: Restore browser demo
+        run: dotnet restore Demo/Avalonia2D.Demo.Browser/Avalonia2D.Demo.Browser.csproj
+      - name: Build browser demo
+        run: dotnet build Demo/Avalonia2D.Demo.Browser/Avalonia2D.Demo.Browser.csproj -c Release --no-restore

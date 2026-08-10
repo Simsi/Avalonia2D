@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Avalonia2D.Backends.OpenGL</RootNamespace>
+    <AssemblyName>Avalonia2D.Backends.OpenGL</AssemblyName>
+    <PackageId>Avalonia2D.Backends.OpenGL</PackageId>
+    <Description>Executable desktop OpenGL/OpenGL ES raster-RHI backend for Avalonia2D.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Avalonia2D.Core/Avalonia2D.Core.csproj" />
+    <ProjectReference Include="../Avalonia2D.Graphics/Avalonia2D.Graphics.csproj" />
+    <ProjectReference Include="../Avalonia2D.Avalonia/Avalonia2D.Avalonia.csproj" />
+    <PackageReference Include="Avalonia" />
+  </ItemGroup>
+</Project>

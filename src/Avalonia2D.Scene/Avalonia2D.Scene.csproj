@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net8.0-browser</TargetFrameworks>
+    <RootNamespace>Avalonia2D.Scene</RootNamespace>
+    <AssemblyName>Avalonia2D.Scene</AssemblyName>
+    <PackageId>Avalonia2D.Scene</PackageId>
+    <Description>Data-oriented 2D world, hierarchy, cameras, command queues and immutable frame snapshots.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Avalonia2D.Core/Avalonia2D.Core.csproj" />
+  </ItemGroup>
+</Project>
